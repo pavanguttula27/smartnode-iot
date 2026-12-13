@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartNode IoT - Smart Home & Automation</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="./js/script.js" defer></script>
+</head>
+<body>
+    <header class="header">
+       <a href="#" class="logo"><img src="./images/logo.svg" alt="logo icon" width="32"> SmartNode IoT</a>
+       <nav class="nav-links">
+           <a href="#features">Features</a>
+           <a href="#devices">Devices</a>
+           <a href="#contact">Contact</a>
+       </nav>
+    </header>
+
+    <main>
+       <section class="hero">
+        <h1>Smart Security & Automation for Every Home</h1>
+        <p>Monitor gas levels, smart locks, and alerts in real time with SmartNode IoT.</p>
+        <a href="#devices" class="btn-primary">Explore Devices</a>
+        <img src="./images/hero.jpg" alt="Living room with smart home devices" class="hero-image">
+       </section>
+        <!-- Key Features Section -->
+    <section id="features" class="features-section">
+      <h2>Why SmartNode IoT</h2>
+      <div class="features-grid">
+        <article class="feature-card">
+          <img src="./images/alerts.svg" alt="" width="48">
+          <h3>Real-Time Alerts</h3>
+          <p>Get instant notifications for gas leaks, door activity, and motion events.</p>
+        </article>
+
+        <article class="feature-card">
+          <img src="./images/energy.svg" alt="" width="48">
+          <h3>Energy Insights</h3>
+          <p>Track connected loads and reduce unnecessary power waste across rooms.</p>
+        </article>
+
+        <article class="feature-card">
+          <img src="./images/setup.svg" alt="" width="48">
+          <h3>Simple Setup</h3>
+          <p>Connect sensors and smart switches in minutes with clear status feedback.</p>
+        </article>
+      </div>
+    </section>
+
+       <section id="devices" class="devices-section">
+        <h2>Our SmartNode Devices</h2>
+        <div class="devices-grid">
+            <article class="device-card">
+               <img src="./images/door-lock.jpg" alt="Smart door lock" class="device-image">
+               <h3>Smart Door Lock</h3>
+               <p>Keyless entry with instant mobile alerts and real-time access logs.</p>
+            </article>
+
+            <article class="device-card">
+               <img src="./images/gas-monitor.jpg" alt="Smart gas monitor" class="device-image">
+               <h3>Gas & Smoke Monitor</h3>
+               <p>Detects gas leaks early and triggers immediate alarm notifications.</p>
+            </article>
+
+            <article class="device-card">
+                <img src="./images/alarm.jpg" alt="Smart alarm" class="device-image">
+                <h3>Smart Security Alarm</h3>
+                <p>24/7 motion detection with instant smartphone alerts when you're away.</p>
+            </article>
+
+            <article class="device-card">
+                <img src="./images/plug.jpg" alt="Smart plug" class="device-image">
+                <h3>Smart Energy Plug</h3>
+                <p>Track power usage and automate appliances from anywhere.</p>
+            </article>
+        </div>
+       </section>
+
+       <section id="testimonials" class="testimonials-section">
+         <h2>What Our Customers Say</h2>
+         <p>Sample reviews for demo purposes</p>
+         <div class="testimonials-grid">
+            <article class="testimonial-card">
+                <div class="avatar">RK</div>
+                <blockquote>
+                   "The SmartNode gas monitor alerted us immediately during a minor leak. That instant phone notification gave us real peace of mind."
+                </blockquote>
+                <p class="customer-name">— Ravi K., Hyderabad</p>
+            </article>
+
+            <article class="testimonial-card">
+                <div class="avatar">AM</div>
+                <blockquote>
+                    "Setting up the smart door lock and motion alarm took less than ten minutes. Now I can check my home security from anywhere."
+                </blockquote>
+                <p class="customer-name">— Ayesha M., Bengaluru</p>
+            </article>
+
+            <article class="testimonial-card">
+                <div class="avatar">MP</div>
+                <blockquote>
+                    "Using the SmartNode energy plugs helped us track heavy appliances and cut our monthly electricity bill noticeably."
+                </blockquote>
+                <p class="customer-name">— Manoj P., Chennai</p>
+            </article>
+         </div>  
+       </section>
+
+       <section id="contact" class="contact-section">
+        <h2>Get in Touch</h2>
+        <form class="contact-form">
+            <label>Your name
+                <input type="text" name="name" required>
+            </label>
+            <label>Your email
+                <input type="email" name="email" required>
+            </label>
+            <label>Which SmartNode device are you interested in?
+                <textarea name="message" rows="4" required></textarea>
+            </label>
+            <button type="submit" class="btn-primary">Send Message</button>
+            <p id="form-status" role="status"></p>
+        </form>
+       </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 SmartNode IoT. All rights reserved.</p>
+    </footer>
+</body>
+</html>
