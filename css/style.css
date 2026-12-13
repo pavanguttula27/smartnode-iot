@@ -252,11 +252,17 @@ section[id]{
     }
 }
 
-@media (max-width:480px){
+@media (max-width:480px){   
+    .header{
+        justify-content: center;
+        gap: 0.25rem;
+        padding: 0.75rem 5%;
+    }
+
     .nav-links{
         width: 100%;
-        justify-content: space-between;
-        gap: 0.5rem;
+        justify-content: center;
+        gap: 2rem;
         font-size: 0.9rem;
 
     }
